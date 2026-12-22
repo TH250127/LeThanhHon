@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thiệp Cưới Online | Thành Tuấn & Thị Hậu</title>
+  <!-- Google Fonts sang trọng phù hợp thiệp cưới -->
+
+
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  
+</head>
+<body class="locked">
+
+  <!-- Nhạc nền: Thay file nhac-cuoi.mp3 của bạn vào cùng thư mục -->
+  <audio id="bg-music" loop preload="auto">
+    <source src="nhac-cuoi.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Nút điều khiển nổi -->
+  <button id="music-btn" class="floating-btn music-btn" title="Bật/Tắt nhạc" aria-label="Bật/Tắt nhạc">
+    <span class="music-icon">♪</span>
+  </button>
+
+  <button id="scroll-toggle-btn" class="floating-btn scroll-btn" title="Tự động cuộn" aria-label="Tự động cuộn">
+    <span id="scroll-icon">⇅</span>
+  </button>
+
+  <!-- Màn hình bìa phong bì (Hiển thị đầu tiên) -->
+  <div id="cover-overlay" class="cover-overlay">
+    <div class="envelope-stage">
+      <p class="cover-script">We got married</p>
+      
+      <div class="envelope-wrapper" id="open-invitation-btn">
+         <!-- Đặt nắp phong bì ở đây (nằm ngoài .envelope-body) -->
+        <div class="envelope-flap-top"></div>
+
+        <!-- Ảnh và thiệp ló ra bên trong phong bì -->
+        <div class="envelope-photos">
+          <img src="images/photo1.jpg" alt="Ảnh cưới 1" class="env-photo env-photo-left" />
+          <img src="images/photo2.jpg" alt="Ảnh cưới 2" class="env-photo env-photo-right" />
+          <div class="env-card">
+            <span class="env-card-script">We're getting married!</span>
+            <span class="env-card-heart">♥</span>
+            <p class="env-card-title">CELEBRATE WITH US</p>
+            <p class="env-card-sub">ON OUR SPECIAL DAY</p>
+          </div>
+        </div>
+
+        <!-- Thân phong bì màu đỏ rượu vang -->
+        <div class="envelope-body">
+          <div class="envelope-flap-left"></div>
+          <div class="envelope-flap-right"></div>
+          <div class="envelope-flap-bottom"></div>
+          <div class="envelope-flap-top"></div>
+          
+          <!-- Dấu sáp niêm phong -->
+          <div class="wax-seal">
+          <img src="images/wax_seal.png" alt="Dấu sáp niêm phong" />
+          </div>
+        </div>
+      </div>
+
+      <h1 class="couple-names cover-names">Thành Tuấn &amp; Thị Hậu</h1>
+      <p class="cover-date">26.01.2027</p>
+      <p class="tap-hint">Nhấn vào phong bì để mở thiệp &amp; phát nhạc</p>
+    </div>
+  </div>
+
+  <!-- Nội dung chính của thiệp cưới -->
+  <main class="invitation-container" id="main-content">
+    
+    <!-- PHẦN 1: HEADER & PHONG BÌ -->
+    <section class="hero-section reveal">
+      <p class="hero-script">We got married</p>
+      <div class="hero-envelope-preview">
+        <div class="envelope-photos static">
+          <img src="images/photo1.jpg" alt="Thành Tuấn & Thị Hậu" class="env-photo env-photo-left" />
+          <img src="images/photo2.jpg" alt="Thành Tuấn & Thị Hậu" class="env-photo env-photo-right" />
+          <div class="env-card">
+            <span class="env-card-script">We're getting married!</span>
+            <span class="env-card-heart">♥</span>
+            <p class="env-card-title">CELEBRATE WITH US</p>
+            <p class="env-card-sub">ON OUR SPECIAL DAY</p>
+          </div>
+        </div>
+        <div class="envelope-body static">
+          <div class="envelope-flap-left"></div>
+          <div class="envelope-flap-right"></div>
+          <div class="envelope-flap-bottom"></div>
+          <div class="wax-seal static"><span></span></div>
+        </div>
+      </div>
+      <h2 class="couple-names">Thành Tuấn &amp; Thị Hậu</h2>
+      <p class="wedding-date-hero">26.01.2027</p>
+    </section>
+
+    <!-- PHẦN 2: LỊCH THÁNG 01.2027 -->
+    <section class="calendar-section burgundy-card reveal">
+      <div class="calendar-grid">
+        <div class="calendar-photo-box">
+          <img src="images/photo3.jpg" alt="Ảnh cô dâu chú rể" />
+        </div>
+        <div class="calendar-table-box">
+          <h3 class="calendar-title">Tháng 01.2027</h3>
+          <table class="calendar-table">
+            <thead>
+              <tr>
+                <th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td></td><td></td><td></td><td></td><td>1</td><td>2</td><td>3</td>
+              </tr>
+              <tr>
+                <td>4</td><td>5</td><td>6</td><td>7</td><td>8</td><td>9</td><td>10</td>
+              </tr>
+              <tr>
+                <td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>16</td><td>17</td>
+              </tr>
+              <tr>
+                <td>18</td><td>19</td><td>20</td><td>21</td><td class="highlight-date-sub">22</td><td>23</td><td>24</td>
+              </tr>
+              <tr>
+                <td>25</td><td class="highlight-date">26</td><td>27</td><td>28</td><td>29</td><td>30</td><td>31</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Khối thông báo lễ thành hôn ngay dưới mục lịch -->
+<div class="wedding-announcement">
+  <p class="announcement-lead">TRÂN TRỌNG THÔNG BÁO LỄ THÀNH HÔN CỦA</p>
+  <p class="announcement-groom">Võ Thành Tuấn</p>
+  <span class="announcement-and">and</span>
+  <p class="announcement-bride">Bùi Thị Hậu</p>
+</div>
+
+    <!-- PHẦN 3: GIỚI THIỆU HAI HỌ & LỜI MỜI -->
+    <section class="family-section reveal">
+      <div class="split-couple-quotes">
+        <div class="quote-photo-col">
+          <img src="images/groom.jpg" alt="Chú rể Thành Tuấn" />
+        </div>
+        <div class="vertical-quotes">
+          <p class="v-text">Em là bình yên anh muốn giữ</p>
+          <span class="mini-hearts">💕</span>
+          <p class="v-text">Anh là hạnh phúc em muốn trao.</p>
+        </div>
+        <div class="quote-photo-col1">
+          <img src="images/bride.jpg" alt="Cô dâu Thị Hậu" />
+        </div>
+      </div>
+
+      <div class="families-info">
+        <div class="family-col">
+          <h3>NHÀ TRAI</h3>
+          <p><strong>ÔNG :</strong> VÕ VĂN DŨNG</p>
+          <p><strong>BÀ :</strong> ĐẶNG THỊ NGỌC THẢO</p>
+          <p class="family-address">Phước Thiện 3 - Phước Hậu - Khánh Hòa</p>
+        </div>
+        <div class="family-col1">
+          <h3>NHÀ GÁI</h3>
+          <p><strong>BÀ :</strong> VÕ THỊ VANG</p>
+          <p class="family-address1">Nhuận Đức - Phước Hữu - Khánh Hòa</p>
+        </div>
+      </div>
+
+      <div class="formal-invite-text">
+        <p class="invite-small">TRÂN TRỌNG KÍNH MỜI</p>
+        <p class="invite-guest">QUÝ KHÁCH</p>
+        <p class="invite-desc">ĐẾN DỰ BỮA TIỆC THÂN MẬT<br>CHUNG VUI CÙNG GIA ĐÌNH CHÚNG TÔI</p>
+      </div>
+    </section>
+
+    <!-- PHẦN 4: THÁNH LỄ HÔN PHỐI & TIỆC MỪNG -->
+    <section class="events-section burgundy-card reveal">
+      <div class="event-block">
+        <h3 class="event-title">THÁNH LỄ HÔN PHỐI</h3>
+        <p class="event-label">VÀO HỒI</p>
+        <p class="event-time">17:00 THỨ SÁU</p>
+        <p class="event-date">22/01/2027</p>
+        <p class="event-lunar">Tức Ngày 15 Tháng 12 Năm Bính Ngọ</p>
+        <h4 class="event-place">TẠI THÁNH ĐƯỜNG GIÁO XỨ<br>PHƯỚC THIỆN</h4>
+        <p class="event-address">Phước Thiện 2 - Phước Hậu - Khánh Hòa</p>
+        <a href="https://maps.app.goo.gl/SFpb95xbcGaqncN69" target="_blank" class="btn-outline">XEM CHỈ ĐƯỜNG</a>
+      </div>
+
+      <hr class="event-divider" />
+
+      <div class="event-block">
+        <h3 class="event-title">TIỆC MỪNG LỄ THÀNH HÔN</h3>
+        <p class="event-label">VÀO HỒI</p>
+        <p class="event-time">11 : 00 THỨ BA</p>
+        <p class="event-date">26 - 01 - 2027</p>
+        <p class="event-lunar">Tức Ngày 19 Tháng 12 Năm Bính Ngọ</p>
+        <h4 class="event-place">TẠI TƯ GIA NHÀ TRAI</h4>
+        <p class="event-address">Phước Thiện 3 - Phước Hậu - Khánh Hòa</p>
+        <a href="https://maps.app.goo.gl/Rthm8g9Pc59EQZGt6" target="_blank" class="btn-outline">XEM CHỈ ĐƯỜNG</a>
+      </div>
+
+      <p class="event-footer-note">
+        Sự hiện diện của Quý Khách<br>
+        Là niềm vinh hạnh cho gia đình chúng tôi
+      </p>
+    </section>
+
+    <!-- PHẦN 5: ALBUM ẢNH CƯỚI -->
+    <section class="gallery-section reveal">
+      <div class="gallery-large">
+        <img src="images/photo_large.jpg" alt="Ảnh cưới lớn Thành Tuấn & Thị Hậu" class="gallery-slide active" />
+         <img src="images/photo4.jfif" class="gallery-slide" />
+         <img src="images/photo5.jfif" class="gallery-slide" />
+
+        <button type="button" class="gallery-prev" aria-label="Ảnh trước">&#10094;</button>
+        <button type="button" class="gallery-next" aria-label="Ảnh tiếp theo">&#10095;</button>
+      </div>
+      <div class="gallery-pair">
+        <img src="images/photo4.jfif" alt="Album ảnh cưới 1" />
+        <img src="images/photo5.jfif" alt="Album ảnh cưới 2" />
+      </div>
+    </section>
+
+    <!-- PHẦN 6: ĐẾM NGƯỢC THỜI GIAN -->
+    <section class="countdown-section reveal">
+      <div class="countdown-boxes">
+        <div class="time-box">
+          <span id="days">0</span>
+          <small>ngày</small>
+        </div>
+        <div class="time-box">
+          <span id="hours">0</span>
+          <small>giờ</small>
+        </div>
+        <div class="time-box">
+          <span id="minutes">0</span>
+          <small>phút</small>
+        </div>
+        <div class="time-box">
+          <span id="seconds">0</span>
+          <small>giây</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- PHẦN 7: XÁC NHẬN THAM DỰ (RSVP) -->
+    <section class="rsvp-section reveal">
+      <p class="rsvp-intro">
+        Vui lòng điền xác nhận để chúng mình đón tiếp và<br>
+        chuẩn bị được chu đáo hơn<br>
+        Trân trọng!
+      </p>
+
+      <div class="rsvp-card">
+        <h3>Xác nhận tham dự</h3>
+        <form id="rsvp-form">
+          <label for="guest-name">Họ và tên</label>
+          <input type="text" id="guest-name" placeholder="Nhập tên của bạn" required />
+
+          <label>Bạn sẽ tham dự chứ?</label>
+          <div class="radio-group">
+            <label class="radio-label">
+              <input type="radio" name="attendance" value="Có, tôi sẽ tham dự" checked />
+              Có, tôi sẽ tham dự
+            </label>
+            <label class="radio-label">
+              <input type="radio" name="attendance" value="Tôi bận, rất tiếc không thể tham dự" />
+              Tôi bận, rất tiếc không thể tham dự
+            </label>
+          </div>
+
+          <button type="submit" class="btn-submit">Gửi xác nhận</button>
+          <p id="rsvp-message" class="rsvp-message"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- PHẦN 8: GỬI QUÀ MỪNG -->
+    <section class="gift-section reveal">
+    <button id="open-gift-btn" class="gift-box-card">
+        <img 
+            src="images/hopqua.gif" 
+            alt="Hộp quà trái tim"
+            class="gift-gif"
+        >
+        <p></p>
+    </button>
+</section>
+
+    <!-- PHẦN 9: LỜI CẢM ƠN -->
+    <section class="thankyou-section reveal">
+      <h3>Lời Cảm Ơn</h3>
+      <p class="thankyou-text">
+        Trân trọng cảm ơn Quý khách đã dành thời gian đến chung vui và chúc phúc cho chúng tôi.
+        Sự hiện diện của Quý vị là niềm vinh hạnh và hạnh phúc lớn lao của gia đình chúng tôi.
+      </p>
+      <div class="thankyou-photo">
+        <img src="images/photo_thankyou.jpg" alt="Lời cảm ơn" />
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Modal Popup Gửi Quà Mừng (Mã QR) -->
+  <div id="gift-modal" class="modal">
+    <div class="modal-content">
+      <span id="close-gift-btn" class="close-modal">&times;</span>
+      <h3>SURPRISED!!!</h3>
+      <p>Cảm ơn bạn đã xem thiệp của chúng mình!</p>
+      <div class="qr-grid">
+        <div class="qr-item">
+         
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
